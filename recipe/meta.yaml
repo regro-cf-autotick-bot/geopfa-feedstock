@@ -1,5 +1,5 @@
 {% set name = "geoPFA" %}
-{% set version = "0.0.20" %}
+{% set version = "0.0.21" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/geopfa-{{ version }}.tar.gz
-  sha256: c2a9a6a4b6e551b65b339eda5022f22c8d472495f7d8067ede114acef7a37bb2
+  sha256: 0b586427a36afc1d5e45a35fdc05bc19eca67d00f8ebec2de659086167225099
 
 build:
   noarch: python
